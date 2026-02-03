@@ -15,7 +15,7 @@
 - 🔧 Building scalable **REST APIs** and **server-side applications** with Node.js
 - 🎨 Passionate about **component-driven development**, **type safety**, and **modern tooling**
 - 🚀 Always exploring **web performance optimization** and **best practices**
-- 🌐 Portfolio: [zoya.dev]([https://zoya-two.vercel.app/])
+- 🌐 Portfolio: [zoya.dev](https://zoya-two.vercel.app/)
 
 ---
 
